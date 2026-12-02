@@ -1,0 +1,8 @@
+# compiled binary
+/ODeauth
+
+# build output
+dist/
+build/
+*.test
+*.out
